@@ -135,7 +135,7 @@ A modular NLP workbench designed to explore Natural Language Processing concepts
 I'm always interested in connecting with people working on AI, Machine Learning, and Generative AI.
 
 -  [LinkedIn](https://www.linkedin.com/in/vishvv111/)
--  [Gmail@](vishwarathinavel3126@gmail.com)
+-  [Gmail](vishwarathinavel3126@gmail.com)
 -  [Portfolio](https://portfolio-pied-eleven-44.vercel.app/portfolio.html)
 
 ---
